@@ -1,1 +1,20 @@
 @import "tailwindcss";
+
+@theme {
+  /* 1. Rojo Seguridad (acento e identidad de marca - 10%) */
+  --color-rojo-carmesi: #d62828;
+  --color-rojo-oscuro: #9e1b1b;
+  --color-rojo-coral: #f25c54;
+  --color-rojo-tinte: #fdecec;
+
+  /* 2. Blanco Técnico y Neutros Claros (lienzo y limpieza - 60%) */
+  --color-blanco-puro: #ffffff;
+  --color-blanco-hielo: #f4f6f9;
+  --color-gris-tecnico: #dce1e7;
+
+  /* 3. Azul Marino Industrial (soporte y autoridad - 30%) */
+  --color-azul-medianoche: #0f1e36;
+  --color-azul-marino: #1d3557;
+  --color-azul-acero: #457b9d;
+  --color-gris-pizarra: #52606d;
+}
